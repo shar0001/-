@@ -1,0 +1,19 @@
+Create a five-second, 16:9 continuous hand-drawn 2D animation of collective resentment. Match the supplied black-and-ivory charcoal and dry-ink editorial illustrations exactly. Hundreds of anonymous faceless figures in angular black clothing reach upward toward a distant white light. No central protagonist. The final composition is @Image1. Treat all other images as visual guidance, not a slideshow or mandatory held poses.
+
+One physical backward camera move through the crowd, fixed virtual 18mm wide-angle lens. Maintain an upward-looking view and strong depth parallax. Hard white overhead backlight, deep black shadows, matte paper grain.
+
+[00.00–00.45] Begin inches from a reaching hand within the dark crowd. The fingers snap open and stretch toward the light; other hands begin rising behind it.
+
+[00.45–01.20] Explosively dolly backward and slightly downward. The first arm narrowly misses the right edge of the lens, trailing a sharp directional ink smear.
+
+[01.20–02.00] Another huge arm rises from the right foreground. Dodge left while continuing to retreat. The arm briefly occludes part of the frame, revealing deeper layers of moving hands as it passes.
+
+[02.00–03.00] Curve back to the right to avoid an arm rising from the left. Maintain backward momentum. Hands extend, wrists twist, shoulders follow, and elongated silhouettes surge upward in staggered overlapping waves. Use expressive in-between deformation and fast, readable foreshortening.
+
+[03.00–04.15] Accelerate backward and downward while tilting upward. Reveal the full scale of the crowd beneath the distant light. Foreground hands sweep past much faster than the distant figures.
+
+[04.15–05.00] Ease the camera into the reference's dramatic wide low-angle composition. The camera slows, but the crowd never freezes: the upward reaching motion and dry-ink flow continue beyond the end of the shot.
+
+Professional hand-drawn animation energy, continuous momentum, physical camera translation, meaningful near misses, organic brush-stroke smears, staggered reaching, overlapping action and follow-through. Preserve the original monochrome graphic style and silhouette design. No cuts, static image zoom, random camera shake, repeated pose holds, excessive flashing, glossy 3D, particles, color, protagonist, pedestal, television, monsters, text or logos.
+
+References: @Image1 = the common final wide low-angle crowd composition (composition guide for the last second, not a held frame). @Image2 = foreground hands and depth reference. @Image3 = diagonal flow reference toward the light (direction guide only). Every hand and arm is drawn in the same dark, rough charcoal and dry ink as the references, never pale or clean.

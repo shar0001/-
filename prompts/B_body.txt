@@ -1,0 +1,19 @@
+Create a five-second, 16:9 continuous hand-drawn 2D animated shot of collective resentment. Strictly match the supplied monochrome charcoal, matte paper, angular editorial illustrations: anonymous faceless people, elongated reaching arms, dry black ink and stark ivory overhead light. No central protagonist. The final composition is @Image1. Use the spiral reference @Image3 only for the direction of the moving ink strokes and depth, not as a mandatory keyframe.
+
+One continuous helical camera pullback through a dense crowd, fixed virtual 18mm wide-angle lens. The camera travels backward and downward along a widening curved path around the upward sightline. A subtle controlled camera roll gradually returns to level. Keep the overhead light as the stable visual anchor. Hard white overhead backlight, deep charcoal shadows, strong foreground-to-background parallax.
+
+[00.00–00.45] Start deep between several overlapping reaching hands, looking steeply upward. Fingers spread and wrists turn independently, seeking the distant white light.
+
+[00.45–01.35] Begin retreating along a leftward curved path. A massive foreground hand narrowly sweeps past the upper right edge of the lens. Black brush strokes emerge from the moving sleeves and silhouettes.
+
+[01.35–02.50] Accelerate along a widening helical path backward and downward, with a restrained camera roll. Rows of reaching shoulders, backs and arms surge upward at different speeds. Their black shapes elongate into expressive directional smears, then reform into readable human silhouettes.
+
+[02.50–03.55] Sweep past another foreground arm. Its silhouette briefly occludes the view and reveals deeper layers of desperate hands. Maintain uninterrupted kinetic momentum. The crowd forms a rising, curved tide of ink and human shapes rather than a literal tornado.
+
+[03.55–04.30] Unroll smoothly toward a level horizon while continuing to pull away. Recenter the distant light in the upper portion of the frame. Reveal the huge scale of the crowd with strong perspective depth.
+
+[04.30–05.00] Decelerate into the same wide low-angle final composition as the common reference. Camera movement eases, while the crowd and reaching hands keep surging upward.
+
+High-energy hand-drawn motion, controlled sweeping camera choreography, coherent directional momentum, exaggerated foreshortening, expressive smear drawings, overlapping action and follow-through. No spinning the entire flat image, no 360-degree barrel roll, no generic vortex transition, no cuts, no static zoom, no frozen crowd, no random shake, no digital effects, no color, no protagonist, pedestal, television, monsters, text or logos.
+
+References: @Image1 = the common final wide low-angle crowd composition (composition guide for the last second, not a held frame). @Image2 = foreground hands and depth reference. @Image3 = spiral flow reference (direction of ink strokes and depth only). Every hand and arm is drawn in the same dark, rough charcoal and dry ink as the references, never pale or clean.
