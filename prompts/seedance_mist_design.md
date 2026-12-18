@@ -53,3 +53,27 @@ Camera: low, looking slightly upward, with a slight upward tilt that follows the
 
 Rules: at most one or two face fragments visible at any moment, never a crowd of faces. No hands, no arms, no full-body figure, no monster. Matte only: no glossy 3D, no plastic sheen, no particle explosion, no lens flare, no digital glow, no fire. No static zoom, no slideshow, no full stop in the middle, no cuts, no text, subtitles or logos.
 ```
+
+## Draft v1 — result
+
+- Job 1971fa24-7760-4501-a6f2-17bfe91fa627, seedance_2_5, omni_reference, draft, 8 s, 16:9,
+  no audio, 24 credits (balance 168 → 144). Output 854x480, 24 fps, 193 frames.
+- URL: https://d8j0ntlcm91z4.cloudfront.net/user_3IgjdDWFC5N0haey2u2IvIziMU3/hf_20261218_114243_1971fa24-7760-4501-a6f2-17bfe91fa627.mp4
+- References: base 01 (6d64f8f1-dda0-40ed-8c29-08ae480fe581), 02 (5378eb5d-3d48-489b-a19b-cf55de3a28db),
+  03 (1a4ca33d-f358-4977-adea-b416938faa30) as image_references.
+- Prompt: the design prompt above, plus the user's six points (micro-hold not freeze, stronger
+  second surge, traces of emotion, minimal faces, restrained camera, style over composition).
+
+Mean frame difference per half second:
+0.0 4.8 · 0.5 6.2 · 1.0 7.9 · 1.5 9.6 · 2.0 11.1 · 2.5 8.5 · 3.0 4.0 · 3.5 4.1 ·
+4.0 18.5 · 4.5 16.2 · 5.0 18.3 · 5.5 18.5 · 6.0 8.2 · 6.5 0.7 · 7.0 0.6 · 7.5 0.4
+
+Observed:
+- 0.0–2.0 accelerating rise, but it reads as black-red flame tongues on an empty paper ground.
+- 2.2–4.1 micro-hold as a spinning red-black knot with one eye and profile: not frozen, but ~1.8 s
+  long instead of 0.6 s.
+- 4.2–6.0 second surge about twice as fast as the first rise: works.
+- 5.2–5.8 base image 03 pasted almost verbatim as full-frame (reference leak), then blurs away.
+- 6.5–8.0 nearly frozen small hanging smoke shape with a red eye (near-still frames 33 of 192).
+- Background is flat empty ivory throughout: the dense charcoal texture of the base images is lost.
+  Cause: the prompt asked for "mostly empty black and ivory paper" in the upper half.
