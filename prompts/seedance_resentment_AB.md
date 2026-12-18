@@ -76,3 +76,31 @@ and "Use the spiral reference @Image3 only for ...".
 | 怨念の圧・スピード感 | 15 | 9 | 11 |
 | 画風・構図の維持 | 15 | 12 | 9 |
 | Total | 100 | 61 | 69 |
+
+## Take C — "more violent" (user feedback after A/B)
+
+User asked for speed ramps, aggressive foreground near misses, reactive dodges, violent
+upward thrusting, stronger parallax, and said the result need not stay faithful to the source
+images. Changes: REF_01 dropped (it became the held first frame in A and B); only REF_02 and REF_03
+as style-only references; end composition described in text; explicit speed-ramp beats.
+
+- Job dba3cbb1-be79-4378-b92e-3d9d3f06a924, seedance_2_5, omni_reference, 5 s, 16:9, 1080p,
+  no audio, 80 credits (balance 248 → 168).
+- URL: https://d8j0ntlcm91z4.cloudfront.net/user_3IgjdDWFC5N0haey2u2IvIziMU3/hf_20261218_044420_dba3cbb1-be79-4378-b92e-3d9d3f06a924.mp4
+- Prompt: in the job record above (Higgsfield); starts "Violent, high-speed hand-drawn 2D animation".
+
+Measured: mean frame difference 74.3 (A 42.2, B 46.3); drawn on twos (alternating high/low
+frame differences).
+
+Observed:
+- 0.0–0.3 s a hand shoots up from the crowd at the lens; 0.3–0.9 s the palm fills the frame
+  in a slow push. This hand is clean cel-shaded with segmented fingers, not charcoal.
+- 1.0–3.8 s black arm silhouettes slash across the lens, full blackout at 1.83 s and 3.8 s,
+  hard speed ramps. Strongest part. The crowd shrinks to a dark horizon mass and the light
+  becomes a horizon starburst. 3.0 s one hand looks multi-fingered.
+- 3.96 → 4.0 s blackout / starburst then an effective cut to the ending.
+- 4.0–5.0 s wide low angle with light at top centre and the crowd still reaching: closest to
+  REF_01 of all takes.
+
+Scores: continuity 17, camera space 18, drawing and hands 11, pressure and speed 14,
+style and composition 9 — total 69.
