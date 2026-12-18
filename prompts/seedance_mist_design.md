@@ -77,3 +77,42 @@ Observed:
 - 6.5–8.0 nearly frozen small hanging smoke shape with a red eye (near-still frames 33 of 192).
 - Background is flat empty ivory throughout: the dense charcoal texture of the base images is lost.
   Cause: the prompt asked for "mostly empty black and ivory paper" in the upper half.
+
+## Method change: image-to-video from base 03
+
+User rejected draft v1 (file 6702.mp4) and asked to animate the illustration itself:
+start_image = 03_generated_base_scream_swirl.png, no end_image, no other references.
+In Seedance 2.5 on Higgsfield, image-to-video = mode omni_reference + media role start_image
+(confirmed with models_explore). Finalizing a draft to 1080p costs the same as a direct
+1080p take (128 credits for 8 s, quoted).
+
+### I2V draft v1
+
+- Job 39b9c9b4-3d25-445b-a5d8-e5306982409c, 480p draft, 8 s, 16:9, no audio, 24 credits (144 → 120).
+- URL: https://d8j0ntlcm91z4.cloudfront.net/user_3IgjdDWFC5N0haey2u2IvIziMU3/hf_20261218_120528_39b9c9b4-3d25-445b-a5d8-e5306982409c.mp4
+
+Prompt:
+```
+Animate this exact illustration. Keep its dry charcoal, paper grain, torn black ink and stark crimson-black contrast. The red-black mass fills the whole frame at all times; no empty beige areas.
+
+The existing black ink, red brush strokes, faces, eyes, mouths and contours themselves move: they stretch, squash and morph continuously into new face shapes while flowing from bottom to top, like dense hand-drawn sakuga. Faces and ink are always one fused mass.
+
+0-3s: everything streams upward, accelerating.
+3-3.6s: near the center the flow tightens and one face snaps into clear focus for a moment, screaming mouth and glowing eye, while the strokes around it keep churning.
+3.6-8s: the face tears apart and the whole mass bursts upward explosively, faster than before; strokes stretch into long upward smears, new face fragments form and dissolve, still surging at the last frame.
+
+Camera almost still; the drawing itself moves. One continuous shot. No new smoke, fire, swirl or particle effects. No hands, arms, bodies, characters, screens or text.
+```
+
+Mean frame difference per half second:
+0.0 4.4 · 0.5 5.9 · 1.0 6.7 · 1.5 5.5 · 2.0 5.4 · 2.5 4.9 · 3.0 5.6 · 3.5 5.6 ·
+4.0 2.2 · 4.5 2.8 · 5.0 5.9 · 5.5 17.3 · 6.0 19.7 · 6.5 19.9 · 7.0 20.3 · 7.5 21.8
+
+Observed:
+- The first frame is NOT image 03. 0–3.3 s is a newly generated pattern of smooth diagonal red-black
+  ribbons with white eye slits, drifting lower-left → upper-right; airbrushed, little charcoal.
+- 03 itself appears at ~3.8 s and is held nearly still until ~5.2 s (≈1.4 s). Seedance placed the
+  start image where the prompt described "one face snaps into clear focus" (3–3.6 s).
+- 5.5–8.0 s strong vertical surge (≈3.5× the first half): the scream face stretches upward and splits
+  into vertical red-black strokes with stretched face fragments; reads partly like flames, gets
+  softer and pinker toward the end (mean luma 56 → 80).
