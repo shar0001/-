@@ -44,3 +44,12 @@ Dynamic in-between motion, smear-like transitions, sharp acceleration and brief 
 AVOID
 slideshow transitions, opening on a static image, long static holds, animated illustration reel, slow zoom into a still picture, generic motion graphics particles, soft smooth morphing, random shaking, cuts to unrelated shots, CRT television, any added faces or new characters, color, text, logos, fantasy symbols, magic circles. No dialogue.
 ```
+
+## Result (job 97b9660c)
+
+- One continuous shot: no cuts, no CRT, tone held throughout.
+- 0.0–4.3 s: the crowd builds slowly into a mound beneath the summit (frame-difference 0.5–3.8). Far too gentle; 52 near-still frames, all in this part.
+- 4.3–6.5 s: the real action. The coat whips wide, huge clawing hands come from the foreground, the camera swoops low, and coat and crowd merge. This works.
+- 6.5–8.0 s: settles into the final image (motion stops at 7.0 s). He is surrounded but not nearly consumed.
+- The large foreground hands at 4.7–5.2 s are again paler and cleaner than the charcoal around them.
+- Pattern across v3 and v4: Seedance spends the first half building slowly. The next attempt should open mid-surge, or use a shorter duration.
